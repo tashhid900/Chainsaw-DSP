@@ -1,0 +1,6 @@
+{
+  "name": "Spectraline DSP",
+  "description": "Modular fixed-order 6-stage audio restoration workstation with stem splitting first, loudness-matched A/B bypass, delta artifact monitoring, and safety-capped spectral masking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
